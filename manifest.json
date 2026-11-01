@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "bgmRevision": "d1eb1836a20ae53b40056e2a89a2a0bc1e8b340c",
+  "bgmRevision": "ec990039adad85e56b7c6d420edbbe9884cc92ce",
   "cg": [
     {
       "id": "Asuka_Casual_Date",
@@ -3184,5 +3184,7 @@
       }
     }
   ],
-  "pasha": []
+  "pasha": [],
+  "conRevision": "ec990039adad85e56b7c6d420edbbe9884cc92ce",
+  "pashaRevision": "ec990039adad85e56b7c6d420edbbe9884cc92ce"
 }
